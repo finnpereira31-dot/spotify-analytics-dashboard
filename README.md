@@ -2,6 +2,9 @@
 
 **A Business Intelligence portfolio project by Finn Pereira**
 
+**[Launch Live Dashboard](https://finnpereira31-dot.github.io/spotify-analytics-dashboard/)**
+
+
 SoundScope turns a historical music-streaming dataset into an interactive decision-support dashboard for music marketing, artist management and distribution teams. It helps analysts compare streaming demand, identify catalog concentration and understand playlist presence across platforms.
 
 ## Dashboard
